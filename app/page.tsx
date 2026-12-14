@@ -11,8 +11,8 @@ import microgpt from "./img/microgpt.png";
 import spiritweb from "./img/spiritWeb.png"
 import Socials from "./Socialhandles/page";
 import Skills from "./Socialhandles/Skills/page";
-import Contact from "./components/contact/page";
-import ClientReviews from "./components/ClientsReviews";
+import Contact from "./pages/contact/page";
+import ClientReviews from "./pages/ClientsReviews";
 import NavMenu from "./components/navmenu";
 import AnimatedBubbles from "./components/AnimatedBubbles";
 import AnimatedText from "./components/AnimatedText";
@@ -21,6 +21,8 @@ import ThemeToggle from "./components/ThemeToggle";
 import reverb_web from "./img/reverb_web.png"
 import meridian_web from "./img/meridian_web.png"
 import jobsphere from "./img/jobsphere.png"
+import event_ticketing from "./img/event_ticketing.png"
+import Projects from "./pages/projects/page";
 
 
 export default async function Home() {
@@ -177,150 +179,7 @@ export default async function Home() {
 
 
 {/* Project section */}
-    <section data-aos='fade-up' data-aos-delay="200" className="text-center mt-28 md:mt-42" id="projects">
-      <div className="text-2xl md:text-3xl text-[#397eff] mb-6 font-bold">Projects</div>
-      <p className="mb-4 text-xs md:text-base p-4">Below are various projects I{`\'`}ve built, made up of personal and clients projects:</p>
-
-      <div className=" flex justify-center items-center flex-wrap w-full gap-12 xl:gap-18 p-[18px] m-auto">
-        <div className="bg-[#2c2c2ce3] rounded-md w-full md:w-[320px] lg:w-[450px] xl:w-[580px] h-auto">
-        <div data-aos='fade-up' data-aos-delay="200" className="xl:w-[580px] lg:w-[450px] md:w-[320px]">
-        <Link href="https://jobsphere-rosy-gamma.vercel.app/">
-          <Image className="w-full h-full rounded-xl" src={jobsphere} alt="" />
-        </Link>
-
-        <div className="p-4">
-        <div className="text-left text-base md:text-[15px] font-bold mb-2">JobShpere</div>
-        <p className="text-left text-xs">An online platform for sharing latest job opportunities and applying for qualified roles.</p>
-        
-       <div className="mt-6 mb-2">
-        <div className="flex flex-wrap md:items-center gap-4 mt-4 w-full">
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Typescript</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Node.js</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Next.js</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Prisma</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">API</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Tailwind CSS</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Responsive Design</div>
-        </div>
-        </div>
-        </div>
-        </div>
-        </div>
-        
-        <div className="bg-[#2c2c2ce3] rounded-md w-full md:w-[320px] lg:w-[450px] xl:w-[580px] h-auto">
-        <div data-aos='fade-up' data-aos-delay="200" className="xl:w-[580px] lg:w-[450px] md:w-[320px]">
-        <Link href="https://www.reverbpointhub.com">
-          <Image className="w-full h-full rounded-xl" src={reverb_web} alt="" />
-        </Link>
-
-        <div className="p-4">
-        <div className="text-left text-base md:text-[18px] font-bold mb-2">Reverb Point Hub LTD</div>
-        <p className="text-left text-xs">REVERB is an integrated, purpose-driven ecosystem connecting people, knowledge and opportunity through inspiring spaces, expert guidance and practical learning.</p>
-        
-       <div className="mt-6 mb-2">
-        <div className="flex items-center gap-[15px] mt-4">
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">React</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[50px] xl:w-[50px] rounded-full text-xs">CSS</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Responsive Design</div>
-        </div>
-        </div>
-        </div>
-        </div>
-        </div>
-
-        <div className="bg-[#2c2c2ce3] rounded-md w-full md:w-[320px] lg:w-[450px] xl:w-[580px] h-auto">
-        <div data-aos='fade-up' data-aos-delay="200" className="xl:w-[580px] lg:w-[450px] md:w-[320px]">
-        <Link href="https://adiele.vercel.app">
-          <Image className="w-full h-full rounded-xl" src={adane} alt="" />
-        </Link>
-
-        <div className="p-4">
-        <div className="text-left text-base md:text-[18px] font-bold mb-2">Adane Technology</div>
-        <p className="text-left text-xs">A real-time project focused at blending technical expertise with artistic vision in turning digital dreams to reality.</p>
-        
-        <div className="mt-6 mb-2">
-        <div className="flex items-center gap-[15px] mt-4">
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">React</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[50px] xl:w-[50px] rounded-full text-xs">CSS</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Responsive Design</div>
-        </div>
-        </div>
-        </div>
-        </div>
-         </div>
-
-        <div className="bg-[#2c2c2ce3] rounded-md w-full md:w-[320px] lg:w-[450px] xl:w-[580px] h-auto">
-        <div data-aos='fade-up' data-aos-delay="200" className="xl:w-[580px] lg:w-[450px] md:w-[320px]">
-        <Link href="https://mayweb.vercel.app/">
-          <Image className="w-full h-full rounded-xl" src={completeweb} alt="" />
-        </Link>
-
-        <div className="p-4">
-        <div className="text-left text-base md:text-[18px] font-bold mb-2">First Tutorial Project</div>
-        <p className="text-left text-xs">My beginner website that includes pricings for various website services as at 2023.</p>
-
-        <div className="mt-6 mb-2">
-        <div className="flex items-center gap-[15px] mt-4">
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">React</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[50px] xl:w-[50px] rounded-full text-xs">CSS</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Responsive Design</div>
-        </div>
-        </div>
-        </div>
-        </div>
-        </div>
-       
-
-        <div className="bg-[#2c2c2ce3] rounded-md w-full md:w-[320px] lg:w-[450px] xl:w-[580px] h-auto">
-        <div data-aos='fade-up' data-aos-delay="200" className="xl:w-[580px] lg:w-[450px] md:w-[320px]">
-        <Link href="https://library-management-system-theta-nine-14.vercel.app/">
-          <Image className="w-full h-full rounded-xl" src={meridian_web} alt="" />
-        </Link>
-
-        <div className="p-4">
-        <div className="text-left text-base md:text-[15px] font-bold mb-2">Meridian University Student Library</div>
-        <p className="text-left text-xs">A school management system for where students conveniently borrow and return books, search for books using author name, genre, or book title.</p>
-        
-         <div className="mt-6 mb-2">
-        <div className="flex flex-wrap md:items-center gap-4 mt-4 w-full">
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Next.js</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Typescript</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">Node.js</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">MongoDB</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[60px] xl:w-[75px] rounded-full text-xs">API</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Tailwind CSS</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] p-2 w-[140px] xl:w-[155px] rounded-full text-xs">Responsive Design</div>
-        </div>
-        </div>
-        </div>
-        </div>
-        </div>
-
-        <div className="bg-[#2c2c2ce3] rounded-md w-full md:w-[320px] lg:w-[450px] xl:w-[580px] h-auto">
-        <div data-aos='fade-up' data-aos-delay="200" className="xl:w-[580px] lg:w-[450px] md:w-[320px]">
-        <Link href="https://thespiritmedia.com.ng">
-          <Image className="w-full h-full rounded-xl" src={spiritweb} alt="" />
-        </Link>
-
-        <div className="p-4">
-        <div className="text-left text-base md:text-[15px] font-bold mb-2">The Spirit Media</div>
-        <p className="text-left text-xs">Your sure plug for foreign numbers, airtime, data, utility subscriptions, etc.</p>
-        
-        <div className="mt-6 mb-2">
-        <div className="flex flex-wrap md:items-center gap-4 mt-4 w-full">
-          <div className="bg-[#181818f2] border border-[#0e0e0e] px-3 py-2 xl:w-[75px] rounded-full text-xs">React</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] px-3 py-2 xl:w-[125px] rounded-full text-xs">Tailwind CSS</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] px-3 py-2 xl:w-[105px] rounded-full text-xs">Typescript</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] px-3 py-2 xl:w-[105px] rounded-full text-xs">Node.js</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] px-3 py-2 xl:w-[105px] rounded-full text-xs">Express</div>
-          <div className="bg-[#181818f2] border border-[#0e0e0e] px-3 py-2 xl:w-[155px] rounded-full text-xs">Responsive Design</div>
-        </div>
-        </div>
-        </div>
-        </div>
-        </div>
-      </div>
-    </section>
+    <Projects />
 
 
 {/* Clients Review section */}

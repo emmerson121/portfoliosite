@@ -2,6 +2,7 @@
 
 export interface ClientReview {
   name: string;
+  name1: string,
   company: string;
   rating: number; // 1–5 stars
   review: string;
@@ -11,6 +12,7 @@ export interface ClientReview {
 export const clientReviews: ClientReview[] = [
   {
     name: "Patrick Ogbu",
+    name1: "PO",
     company: "Marat Education",
     rating: 5,
     review:
@@ -19,6 +21,7 @@ export const clientReviews: ClientReview[] = [
   },
   {
     name: "David Stephen",
+    name1: "DS",
     company: "Infotech Services",
     rating: 4,
     review:
@@ -27,6 +30,7 @@ export const clientReviews: ClientReview[] = [
   },
   {
     name: "Georginia Benedict",
+    name1: "GB",
     company: "UrbanWorks Design",
     rating: 5,
     review:

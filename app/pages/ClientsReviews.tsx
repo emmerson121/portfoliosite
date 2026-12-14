@@ -6,6 +6,8 @@ import { clientReviews } from "../data/reviews";
 
 const ClientReviews: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  // CHANGE: remembers which image paths failed to load
+  const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -35,15 +37,29 @@ const ClientReviews: React.FC = () => {
 
         <div data-aos='fade-up' data-aos-delay="200" className="w-full md:w-[50%] lg:w-[50%]">
         <div className="relative hover:scale-[1.02] transition-transform duration-500  xl:h-[280px] rounded-xl shadow-md mx-auto w-full max-w-md bg-gradient-to-br from-[#0e0e0e] to-[#002b5b] ease-in-out">
-          {review.image && (
+          {/* CHANGE START: show the image, or bold initials if it is missing or broken */}
+          {review.image && !brokenImages[review.image] ? (
             <Image
-            width={100}
-            height={100}
+              key={review.image}
+              width={100}
+              height={100}
               src={review.image}
               alt={review.name}
+              onError={() =>
+                setBrokenImages((prev) => ({ ...prev, [review.image!]: true }))
+              }
               className="w-20 h-20 rounded-full object-cover mx-auto mb-4 border-4 border-indigo-100"
             />
+          ) : (
+            <div
+              role="img"
+              aria-label={review.name}
+              className="w-20 h-20 rounded-full mx-auto mb-4 border-4 border-indigo-100 bg-[#397eff] flex items-center justify-center text-2xl font-bold text-white"
+            >
+              {review.name1}
+            </div>
           )}
+          {/* CHANGE END */}
 
           <h3 className="text-lg font-semibold text-white">
             {review.name}
@@ -58,7 +74,7 @@ const ClientReviews: React.FC = () => {
             {/* {"☆".repeat(5 - review.rating)} */}
           </div>
         </div>
-        
+
         {/* navigation dots */}
         <div className="flex justify-center mt-6 space-x-2">
           {clientReviews.map((_, index) => (
@@ -79,4 +95,3 @@ const ClientReviews: React.FC = () => {
 };
 
 export default ClientReviews;
-
